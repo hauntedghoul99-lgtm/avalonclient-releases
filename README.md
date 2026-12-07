@@ -1,6 +1,6 @@
-# Akemi Client: instaladores
+# Avalon Client: instaladores
 
-Este repo solo guarda los instaladores de Akemi Client para Windows y los archivos que usa su actualización automática. El código no está aquí.
+Este repo solo guarda los instaladores de Avalon Client para Windows y los archivos que usa su actualización automática. El código no está aquí.
 
 Descarga la última versión en [Releases](https://github.com/hauntedghoul99-lgtm/cobaltclient-releases/releases/latest).
 
